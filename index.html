@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fibonacci Flow - Three.js Exploration</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="panel">
+        <h1>Fibonacci Flow</h1>
+        <p>
+          Explore an interactive Fibonacci spiral rendered with <strong>Three.js</strong>.
+          Adjust the sequence length to watch the spiral bloom using the golden angle.
+        </p>
+        <div class="control">
+          <label for="count">Fibonacci terms: <span id="count-value">34</span></label>
+          <input type="range" id="count" min="5" max="89" step="1" value="34" />
+        </div>
+        <button id="reset">Reset Camera</button>
+        <p class="hint">
+          Drag to orbit, scroll to zoom. Points are scaled by their Fibonacci ratios and
+          coloured by growth stage.
+        </p>
+      </section>
+      <section class="canvas-wrapper">
+        <canvas id="scene"></canvas>
+      </section>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
